@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Deep Space Dark Background -->
+    <path
+        android:fillColor="#050811"
+        android:pathData="M0,0h108v108h-108z" />
+
+    <!-- Outer Neon Cyan Orbit Ring -->
+    <path
+        android:strokeColor="#00F3FF"
+        android:strokeWidth="3.5"
+        android:fillColor="#0B192C"
+        android:pathData="M54,20A34,34 0 1,1 53.9,20Z" />
+
+    <!-- Inner Glowing Core -->
+    <path
+        android:fillColor="#00F3FF"
+        android:pathData="M54,36A18,18 0 1,1 53.9,36Z" />
+
+    <!-- Center Energy Node -->
+    <path
+        android:fillColor="#E6F4FF"
+        android:pathData="M54,46A8,8 0 1,1 53.9,46Z" />
+
+</vector>
